@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1313 300" width="1313" height="300" role="img" aria-label="Sobre mí — @RobinsonAG1">
+  <defs>
+    <style>text { font-variant-numeric: tabular-nums; }</style>
+    <linearGradient id="b-dark-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161512"/>
+      <stop offset="1" stop-color="#0c0c0b"/>
+    </linearGradient>
+    <radialGradient id="b-dark-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e6b34a" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#e6b34a" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#e6b34a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b-dark-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3a1"/>
+      <stop offset="1" stop-color="#d2ad55"/>
+    </linearGradient>
+    <linearGradient id="b-dark-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8c874"/>
+      <stop offset="1" stop-color="#6e5526"/>
+    </linearGradient>
+    <pattern id="b-dark-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3a3226"/>
+    </pattern>
+    
+    <linearGradient id="b-dark-flame-outer" x1="0" y1="1" x2="0.55" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/>
+      <stop offset="0.45" stop-color="#ff8a1e"/>
+      <stop offset="1" stop-color="#ffc93c"/>
+    </linearGradient>
+    <linearGradient id="b-dark-flame-inner" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0" stop-color="#ffd24a"/>
+      <stop offset="1" stop-color="#fff3b0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1313" height="300" fill="#0a0a0a"/>
+  <rect x="1" y="1" width="1311" height="298" rx="26" fill="url(#b-dark-bg)" stroke="#26231d" stroke-width="1.5"/>
+  <rect x="756" y="16" width="560" height="268" rx="22" fill="url(#b-dark-dots)" opacity="0.55"/>
+  <circle cx="1056" cy="150" r="250" fill="url(#b-dark-glow)"/>
+
+  <!-- insignia -->
+  <rect x="70" y="58" width="332" height="34" rx="17" fill="#1c1810" stroke="#3a2f18" stroke-width="1.2"/>
+  <text x="236" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#e2c675">DESARROLLO DE SOFTWARE · SENA</text>
+
+  <!-- nombre -->
+  <text x="68" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="72" font-weight="800" fill="#f4f1ea" letter-spacing="-1.6">Sobre<tspan fill="url(#b-dark-gold)"> mí</tspan></text>
+
+  <!-- línea decorativa -->
+  <rect x="72" y="198" width="64" height="3" rx="1.5" fill="url(#b-dark-gold)"/>
+
+  <!-- ubicación y usuario -->
+  <text x="72" y="238" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#918b7e" letter-spacing="0.2"><tspan fill="#e2c675">@RobinsonAG1</tspan>  ·  Colombia</text>
+
+  <!-- emblema -->
+  <circle cx="1056" cy="150" r="94" fill="#13110d" stroke="url(#b-dark-ring)" stroke-width="1.8"/>
+  <circle cx="1056" cy="150" r="78" fill="none" stroke="#3a2f1b" stroke-width="1.6" stroke-dasharray="2 8" stroke-linecap="round"/>
+  <g transform="translate(1022 116) scale(2.83)">
+    <path d="M12.9 1.6c.2 3.1 1.4 5.3 3.2 7.2 1.7 1.8 3.2 3.8 3.2 6.7 0 4.1-3.3 7.3-7.3 7.3s-7.3-3.2-7.3-7.3c0-2.3.9-4.2 2.3-5.7.4 1.4 1.1 2.4 2 3 .1-4.5 1.4-8.4 3.9-11.2z" fill="url(#b-dark-flame-outer)"/>
+    <path d="M12.5 11.2c1.2 1.8 2.7 2.9 2.7 5 0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1c0-1.6.9-2.7 1.9-3.6.3.8.8 1.3 1.4 1.6 0-1-.1-2 .2-3z" fill="url(#b-dark-flame-inner)"/></g>
+
+  <!-- destellos -->
+  <path d="M924 75 Q925.62 82.38 933 84 Q925.62 85.62 924 93 Q922.38 85.62 915 84 Q922.38 82.38 924 75Z" fill="#e2c675" opacity="0.9"/>
+  <path d="M1172 62 Q1173.08 66.92 1178 68 Q1173.08 69.08 1172 74 Q1170.92 69.08 1166 68 Q1170.92 66.92 1172 62Z" fill="#e2c675" opacity="0.65"/>
+  <path d="M1184 212 Q1185.44 218.56 1192 220 Q1185.44 221.44 1184 228 Q1182.56 221.44 1176 220 Q1182.56 218.56 1184 212Z" fill="#e2c675" opacity="0.75"/>
+  <path d="M938 231 Q938.9 235.1 943 236 Q938.9 236.9 938 241 Q937.1 236.9 933 236 Q937.1 235.1 938 231Z" fill="#e2c675" opacity="0.55"/>
+</svg>

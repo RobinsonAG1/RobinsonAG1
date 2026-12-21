@@ -1,4 +1,10 @@
-## 👋 Sobre mí
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+    <img src="assets/banner-light.svg" alt="Sobre mí · Desarrollo de software · SENA" width="100%">
+  </picture>
+</div>
 
 - 🎓 Estudiante de **desarrollo de software** en el SENA (Centro de Gestión Agroempresarial del Oriente).
 - 🛠️ Me gusta convertir ideas en proyectos completos: APIs, aplicaciones y videojuegos.
