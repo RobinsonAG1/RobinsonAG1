@@ -6,6 +6,7 @@
   </picture>
 </div>
 
+
 - 🎓 Estudiante de **desarrollo de software** en el SENA (Centro de Gestión Agroempresarial del Oriente).
 - 🛠️ Me gusta convertir ideas en proyectos completos: APIs, aplicaciones y videojuegos.
 - 🌱 Practicando a diario con **Python, Java, TypeScript, JavaScript y GDScript**.
