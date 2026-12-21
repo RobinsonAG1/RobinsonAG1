@@ -29,7 +29,6 @@ const n = (v) => Number(v.toFixed(2));
 
 const P = {
   dark: {
-    rootBg: '#0a0a0a',
     cardBg: ['#161512', '#0c0c0b'],
     cardStroke: '#26231d',
     glow: '#e6b34a',
@@ -47,7 +46,6 @@ const P = {
     sparkle: '#e2c675',
   },
   light: {
-    rootBg: '#ffffff',
     cardBg: ['#fdfaf3', '#f4ecda'],
     cardStroke: '#e6dcc4',
     glow: '#e6b34a',
@@ -137,12 +135,16 @@ function renderBanner(pal, scheme) {
     <pattern id="${id('dots')}" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.2" fill="${pal.dots}"/>
     </pattern>
+    <clipPath id="${id('card')}">
+      <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12"/>
+    </clipPath>
     ${flameDefs(id('flame'))}
   </defs>
-  <rect x="0" y="0" width="${W}" height="${H}" fill="${pal.rootBg}"/>
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12" fill="url(#${id('bg')})" stroke="${pal.cardStroke}" stroke-width="1.5"/>
-  <rect x="${cx - 300}" y="16" width="560" height="268" rx="22" fill="url(#${id('dots')})" opacity="0.55"/>
-  <circle cx="${cx}" cy="${cy}" r="250" fill="url(#${id('glow')})"/>
+  <g clip-path="url(#${id('card')})">
+    <rect x="${cx - 300}" y="16" width="560" height="268" rx="22" fill="url(#${id('dots')})" opacity="0.55"/>
+    <circle cx="${cx}" cy="${cy}" r="250" fill="url(#${id('glow')})"/>
+  </g>
 
   <!-- insignia -->
   <rect x="${badgeX}" y="${badgeY}" width="${badgeW}" height="${badgeH}" rx="${badgeH / 2}" fill="${pal.badgeBg}" stroke="${pal.badgeStroke}" stroke-width="1.2"/>

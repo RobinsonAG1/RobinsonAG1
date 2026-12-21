@@ -21,6 +21,9 @@
     <pattern id="b-light-dots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.2" fill="#e3d8c1"/>
     </pattern>
+    <clipPath id="b-light-card">
+      <rect x="1" y="1" width="1311" height="298" rx="12"/>
+    </clipPath>
     
     <linearGradient id="b-light-flame-outer" x1="0" y1="1" x2="0.55" y2="0">
       <stop offset="0" stop-color="#ff5a1f"/>
@@ -32,10 +35,11 @@
       <stop offset="1" stop-color="#fff3b0"/>
     </linearGradient>
   </defs>
-  <rect x="0" y="0" width="1313" height="300" fill="#ffffff"/>
   <rect x="1" y="1" width="1311" height="298" rx="12" fill="url(#b-light-bg)" stroke="#e6dcc4" stroke-width="1.5"/>
-  <rect x="756" y="16" width="560" height="268" rx="22" fill="url(#b-light-dots)" opacity="0.55"/>
-  <circle cx="1056" cy="150" r="250" fill="url(#b-light-glow)"/>
+  <g clip-path="url(#b-light-card)">
+    <rect x="756" y="16" width="560" height="268" rx="22" fill="url(#b-light-dots)" opacity="0.55"/>
+    <circle cx="1056" cy="150" r="250" fill="url(#b-light-glow)"/>
+  </g>
 
   <!-- insignia -->
   <rect x="70" y="58" width="332" height="34" rx="17" fill="#f5ebce" stroke="#e6d4a3" stroke-width="1.2"/>
