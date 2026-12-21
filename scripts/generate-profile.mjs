@@ -140,7 +140,7 @@ function renderBanner(pal, scheme) {
     ${flameDefs(id('flame'))}
   </defs>
   <rect x="0" y="0" width="${W}" height="${H}" fill="${pal.rootBg}"/>
-  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="26" fill="url(#${id('bg')})" stroke="${pal.cardStroke}" stroke-width="1.5"/>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12" fill="url(#${id('bg')})" stroke="${pal.cardStroke}" stroke-width="1.5"/>
   <rect x="${cx - 300}" y="16" width="560" height="268" rx="22" fill="url(#${id('dots')})" opacity="0.55"/>
   <circle cx="${cx}" cy="${cy}" r="250" fill="url(#${id('glow')})"/>
 

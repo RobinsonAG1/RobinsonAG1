@@ -33,7 +33,7 @@
     </linearGradient>
   </defs>
   <rect x="0" y="0" width="1313" height="300" fill="#ffffff"/>
-  <rect x="1" y="1" width="1311" height="298" rx="26" fill="url(#b-light-bg)" stroke="#e6dcc4" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1311" height="298" rx="12" fill="url(#b-light-bg)" stroke="#e6dcc4" stroke-width="1.5"/>
   <rect x="756" y="16" width="560" height="268" rx="22" fill="url(#b-light-dots)" opacity="0.55"/>
   <circle cx="1056" cy="150" r="250" fill="url(#b-light-glow)"/>
 
