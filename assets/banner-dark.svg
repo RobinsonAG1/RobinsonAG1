@@ -38,18 +38,17 @@
   <circle cx="1056" cy="150" r="250" fill="url(#b-dark-glow)"/>
 
   <!-- insignia -->
-  <rect x="70" y="50" width="332" height="34" rx="17" fill="#1c1810" stroke="#3a2f18" stroke-width="1.2"/>
-  <text x="236" y="72" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#e2c675">DESARROLLO DE SOFTWARE · SENA</text>
+  <rect x="70" y="58" width="332" height="34" rx="17" fill="#1c1810" stroke="#3a2f18" stroke-width="1.2"/>
+  <text x="236" y="80" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.6" fill="#e2c675">DESARROLLO DE SOFTWARE · SENA</text>
 
   <!-- nombre -->
-  <text x="68" y="165" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="72" font-weight="800" fill="#e9e5dc" letter-spacing="-1.6">Robinson<tspan fill="url(#b-dark-gold)"> Aguilar</tspan></text>
+  <text x="68" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="72" font-weight="800" fill="#f4f1ea" letter-spacing="-1.6">Robinson<tspan fill="url(#b-dark-gold)"> Aguilar</tspan></text>
 
   <!-- línea decorativa -->
-  <rect x="72" y="187" width="64" height="3" rx="1.5" fill="url(#b-dark-gold)"/>
+  <rect x="72" y="198" width="64" height="3" rx="1.5" fill="url(#b-dark-gold)"/>
 
-  <!-- tagline y meta -->
-  <text x="72" y="222" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="21" font-weight="500" fill="#c3bdb0">Construyendo ideas con código: Python, Java, TypeScript y Godot.</text>
-  <text x="72" y="256" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#918b7e" letter-spacing="0.2"><tspan fill="#e2c675">@RobinsonAG1</tspan>  ·  Colombia</text>
+  <!-- ubicación y usuario -->
+  <text x="72" y="238" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#918b7e" letter-spacing="0.2"><tspan fill="#e2c675">@RobinsonAG1</tspan>  ·  Colombia</text>
 
   <!-- emblema -->
   <circle cx="1056" cy="150" r="94" fill="#13110d" stroke="url(#b-dark-ring)" stroke-width="1.8"/>
