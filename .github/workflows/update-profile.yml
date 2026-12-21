@@ -1,0 +1,43 @@
+name: Actualizar tarjetas del perfil
+
+on:
+  schedule:
+    - cron: '23 6 * * *' # todos los días a las 06:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/update-profile.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generar tarjetas SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate-profile.mjs
+
+      - name: Publicar cambios
+        run: |
+          if [ -z "$(git status --porcelain assets data)" ]; then
+            echo "Sin cambios en las tarjetas."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data
+          git commit -m "chore: actualizar tarjetas del perfil"
+          git push

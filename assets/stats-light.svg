@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1313 138" width="1313" height="138" role="img" aria-label="Estadísticas de RobinsonAG1 en GitHub">
+  <defs>
+    <style>text { font-variant-numeric: tabular-nums; }</style>
+    <linearGradient id="s-light-num" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a07c26"/>
+      <stop offset="1" stop-color="#7d5f16"/>
+    </linearGradient>
+    
+    <linearGradient id="s-light-flame-outer" x1="0" y1="1" x2="0.55" y2="0">
+      <stop offset="0" stop-color="#ff5a1f"/>
+      <stop offset="0.45" stop-color="#ff8a1e"/>
+      <stop offset="1" stop-color="#ffc93c"/>
+    </linearGradient>
+    <linearGradient id="s-light-flame-inner" x1="0" y1="1" x2="0.4" y2="0">
+      <stop offset="0" stop-color="#ffd24a"/>
+      <stop offset="1" stop-color="#fff3b0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1313" height="138" fill="#ffffff"/>
+  
+  <g>
+    <rect x="53" y="10" width="289.75" height="118" rx="20" fill="#fbf8f0" stroke="#e9e1cf" stroke-width="1.5"/>
+    <text x="81" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#s-light-num)" letter-spacing="-1">255</text>
+    <text x="82" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#847a65">contribuciones este año</text>
+    <g opacity="0.95"><g transform="translate(292.75 36) scale(1)">
+    <path d="M12.9 1.6c.2 3.1 1.4 5.3 3.2 7.2 1.7 1.8 3.2 3.8 3.2 6.7 0 4.1-3.3 7.3-7.3 7.3s-7.3-3.2-7.3-7.3c0-2.3.9-4.2 2.3-5.7.4 1.4 1.1 2.4 2 3 .1-4.5 1.4-8.4 3.9-11.2z" fill="url(#s-light-flame-outer)"/>
+    <path d="M12.5 11.2c1.2 1.8 2.7 2.9 2.7 5 0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1c0-1.6.9-2.7 1.9-3.6.3.8.8 1.3 1.4 1.6 0-1-.1-2 .2-3z" fill="url(#s-light-flame-inner)"/></g></g>
+  </g>
+  <g>
+    <rect x="358.75" y="10" width="289.75" height="118" rx="20" fill="#fbf8f0" stroke="#e9e1cf" stroke-width="1.5"/>
+    <text x="386.75" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#s-light-num)" letter-spacing="-1">40</text>
+    <text x="387.75" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#847a65">días activos este año</text>
+    <g opacity="0.95"><g transform="translate(598.5 36) scale(1)">
+    <path d="M12.9 1.6c.2 3.1 1.4 5.3 3.2 7.2 1.7 1.8 3.2 3.8 3.2 6.7 0 4.1-3.3 7.3-7.3 7.3s-7.3-3.2-7.3-7.3c0-2.3.9-4.2 2.3-5.7.4 1.4 1.1 2.4 2 3 .1-4.5 1.4-8.4 3.9-11.2z" fill="url(#s-light-flame-outer)"/>
+    <path d="M12.5 11.2c1.2 1.8 2.7 2.9 2.7 5 0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1c0-1.6.9-2.7 1.9-3.6.3.8.8 1.3 1.4 1.6 0-1-.1-2 .2-3z" fill="url(#s-light-flame-inner)"/></g></g>
+  </g>
+  <g>
+    <rect x="664.5" y="10" width="289.75" height="118" rx="20" fill="#fbf8f0" stroke="#e9e1cf" stroke-width="1.5"/>
+    <text x="692.5" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#s-light-num)" letter-spacing="-1">6</text>
+    <text x="693.5" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#847a65">días de mejor racha</text>
+    <g opacity="0.95"><g transform="translate(904.25 36) scale(1)">
+    <path d="M12.9 1.6c.2 3.1 1.4 5.3 3.2 7.2 1.7 1.8 3.2 3.8 3.2 6.7 0 4.1-3.3 7.3-7.3 7.3s-7.3-3.2-7.3-7.3c0-2.3.9-4.2 2.3-5.7.4 1.4 1.1 2.4 2 3 .1-4.5 1.4-8.4 3.9-11.2z" fill="url(#s-light-flame-outer)"/>
+    <path d="M12.5 11.2c1.2 1.8 2.7 2.9 2.7 5 0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1c0-1.6.9-2.7 1.9-3.6.3.8.8 1.3 1.4 1.6 0-1-.1-2 .2-3z" fill="url(#s-light-flame-inner)"/></g></g>
+  </g>
+  <g>
+    <rect x="970.25" y="10" width="289.75" height="118" rx="20" fill="#fbf8f0" stroke="#e9e1cf" stroke-width="1.5"/>
+    <text x="998.25" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="44" font-weight="800" fill="url(#s-light-num)" letter-spacing="-1">12</text>
+    <text x="999.25" y="105" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="16.5" font-weight="500" fill="#847a65">repositorios públicos</text>
+    <g opacity="0.95"><g transform="translate(1210 36) scale(1)">
+    <path d="M12.9 1.6c.2 3.1 1.4 5.3 3.2 7.2 1.7 1.8 3.2 3.8 3.2 6.7 0 4.1-3.3 7.3-7.3 7.3s-7.3-3.2-7.3-7.3c0-2.3.9-4.2 2.3-5.7.4 1.4 1.1 2.4 2 3 .1-4.5 1.4-8.4 3.9-11.2z" fill="url(#s-light-flame-outer)"/>
+    <path d="M12.5 11.2c1.2 1.8 2.7 2.9 2.7 5 0 1.7-1.4 3.1-3.1 3.1s-3.1-1.4-3.1-3.1c0-1.6.9-2.7 1.9-3.6.3.8.8 1.3 1.4 1.6 0-1-.1-2 .2-3z" fill="url(#s-light-flame-inner)"/></g></g>
+  </g>
+</svg>
